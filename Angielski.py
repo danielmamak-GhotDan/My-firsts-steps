@@ -42,8 +42,10 @@ words = {
    'tail': 'ogon',
    'remove': 'usunąć',
    'request': 'wniosek',
-   'remote': 'zdalny', 
-}
+   'remote': 'zdalny',
+   'blank line': 'pusta linia',
+   'contains': 'zawiera',
+   }
 
 eng_words = list(words.keys())
 random.shuffle(eng_words)
