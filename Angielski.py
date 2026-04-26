@@ -20,7 +20,7 @@ words = {
    'found but': 'znalezione',
    'quote': 'cudzysłów',
    'the phrase': 'wyrażenie',
-   'case insenstive': 'bez uwzględniena wielkości liter',
+   'case insensitive': 'bez uwzględnienia wielkości liter',
    'while being': 'podczas gdy jest',
    'appears': 'pojawia się',
    'the number of times': 'ile razy',
